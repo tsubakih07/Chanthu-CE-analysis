@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use this code, please cite it as below.
+type: software
+title: Analysis code for convective elements in Typhoon Chanthu (2021) over northern Taiwan
+authors:
+  - family-names: Hosokawa
+    given-names: Tsubaki
+    orcid: https://orcid.org/0009-0004-5857-045X
+version: 1.0.0
+license: MIT
+repository-code: https://github.com/tsubakih07/Chanthu-CE-analysis
+abstract: >-
+  Python code for the analysis and Figs. 2-4 of the paper "Orographic Enhancement of
+  Landfalling Convective Elements embedded in Typhoon Chanthu (2021)" by T. Hosokawa and
+  C.-K. Yu: detection of the convective-element centers, distance from the landfall point,
+  phase classification, retrieval of raindrop size distribution parameters, and plotting.
+  No observational data are included.
